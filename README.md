@@ -298,10 +298,6 @@ deploy-to-servers:
 4. **Push** vers la branche (`git push origin feature/nouvelle-fonctionnalite`)
 5. **Créer** une Merge Request
 
-## 📄 Licence
-
-Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
-
 ## 👥 Auteurs
 
 - **Votre Nom** - *Développement initial* - [VotreProfil](https://gitlab.com/votre-profil)
@@ -315,8 +311,7 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 ## 📞 Support
 
 Pour toute question ou problème :
-- **Issues GitLab** : [Créer un ticket](https://gitlab.com/votre-projet/gestion-imprimante-locale/-/issues)
-- **Email** : support@votre-domaine.com
+- **Issues GitLab** : [Créer un ticket](https://gitlab.villejuif.fr/dsio_infra/scripts-utiles/-/issues)
 - **Documentation** : [Wiki du projet](https://gitlab.com/votre-projet/gestion-imprimante-locale/-/wikis/home)
 
 ---
