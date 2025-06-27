@@ -307,9 +307,7 @@ deploy-to-servers:
 
 ## 🙏 Remerciements
 
-- Équipe IT pour les tests et retours
-- Communauté PowerShell pour les bonnes pratiques
-- Utilisateurs finaux pour leurs suggestions
+- [Claude](https://claude.ai/public/artifacts/de380ff7-6089-423f-a43a-878be05d90ac) 
 
 ## 📞 Support
 
