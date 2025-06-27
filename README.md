@@ -43,11 +43,14 @@
 
 ## 📦 Installation
 
-1. **Cloner le repository :**
+1. **Recupérer le script :**
+
+   1. *Cloner le repository :*
    ```bash
-   git clone https://gitlab.com/votre-projet/gestion-imprimante-locale.git
-   cd gestion-imprimante-locale
+   git clone git@git.villejuif.fr:dsio_infra/scripts-utiles.git
    ```
+   2. *télécharger le script :*
+      Il est télélchargeable [depuis ce lien](https://gitlab.villejuif.fr/dsio_infra/scripts-utiles/-/raw/main/GestionImprimanteLocale/GestionImprimanteLocale.ps1?ref_type=heads&inline=false)
 
 2. **Vérifier la politique d'exécution PowerShell :**
    ```powershell
