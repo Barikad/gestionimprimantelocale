@@ -303,7 +303,7 @@ deploy-to-servers:
 
 ## 👥 Auteurs
 
-- **Votre Nom** - *Développement initial* - [VotreProfil](https://gitlab.com/votre-profil)
+- **Joachim COQBLIN* - *Développement initial* - [Gitlab](https://gitlab.villejuif.fr/J-COQBLIN)
 
 ## 🙏 Remerciements
 
