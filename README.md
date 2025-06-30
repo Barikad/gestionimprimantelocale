@@ -259,32 +259,13 @@ Driver : Generic / Text Only
 Test d'impression : Oui
 ```
 
-## 🔄 Workflow GitLab CI/CD
-
-### Exemple de pipeline `.gitlab-ci.yml`
-
-```yaml
-stages:
-  - validate
-  - deploy
-
-validate-script:
-  stage: validate
-  script:
-    - powershell.exe -Command "Get-Help .\GestionImprimanteLocale.ps1"
-    - powershell.exe -ExecutionPolicy Bypass -Command ".\GestionImprimanteLocale.ps1 -WhatIf"
-  only:
-    - merge_requests
-
-deploy-to-servers:
-  stage: deploy
-  script:
-    - copy GestionImprimanteLocale.ps1 \\server\scripts\
-  only:
-    - main
-```
-
 ## 📝 Changelog
+
+### Version 1..0
+- Support TCP/IP et nom DNS
+- Gestion des drivers vie le numéro du menu
+- Correction de bugs
+
 
 ### Version 1.0.0
 - Interface interactive complète
