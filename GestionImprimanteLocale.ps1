@@ -1,4 +1,4 @@
-﻿# Script PowerShell pour créer une imprimante locale
+# Script PowerShell pour créer une imprimante locale
 # Nécessite des privilèges administrateur
 
 # ==============================================
@@ -388,7 +388,7 @@ do {
                         Write-ColorOutput "Suppression annulée." "Yellow"
                         break
                     }
-                    if ($deleteChoice -match '^\d+ -and ([int]$deleteChoice -ge 1 -and [int]$deleteChoice -le $printers.Count)) {
+                    if ($deleteChoice -match '^\d+$' -and ([int]$deleteChoice -ge 1 -and [int]$deleteChoice -le $printers.Count)) {
                         $selectedIndex = [int]$deleteChoice - 1
                         $printerToDelete = $printers[$selectedIndex]
                         try {
@@ -400,7 +400,7 @@ do {
                     } else {
                         Write-ColorOutput "Choix invalide. Veuillez entrer un numéro valide ou 0 pour annuler." "Red"
                     }
-                } while (-not ($deleteChoice -match '^\d+ -and ([int]$deleteChoice -ge 0 -and [int]$deleteChoice -le $printers.Count)))
+                } while (-not ($deleteChoice -match '^\d+$' -and ([int]$deleteChoice -ge 0 -and [int]$deleteChoice -le $printers.Count)))
             } else {
                 Write-ColorOutput "Aucune imprimante à supprimer." "Yellow"
             }
