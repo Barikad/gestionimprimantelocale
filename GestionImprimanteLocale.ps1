@@ -1,4 +1,4 @@
-# Script PowerShell pour créer une imprimante locale
+﻿# Script PowerShell pour créer une imprimante locale
 # Nécessite des privilèges administrateur
 
 # ==============================================
