@@ -327,12 +327,15 @@ function New-LocalPrinter {
 # Fonction pour lister les imprimantes existantes
 function Show-ExistingPrinters {
     Write-ColorOutput "`n=== Imprimantes actuellement installées ===" "Cyan"
-    $printers = Get-Printer
+    $printers = Get-Printer | Sort-Object Name # Trier pour une numérotation cohérente
     if ($printers) {
-        $printers | Select-Object Name, DriverName, PortName, Shared, PrinterStatus | Format-Table -AutoSize
+        for ($i = 0; $i -lt $printers.Count; $i++) {
+            Write-ColorOutput "  $($i+1). $($printers[$i].Name) (Driver: $($printers[$i].DriverName), Port: $($printers[$i].PortName))" "White"
+        }
     } else {
         Write-ColorOutput "Aucune imprimante installée." "Yellow"
     }
+    return $printers # Retourne la liste des objets imprimantes
 }
 
 # Fonction pour lister les drivers disponibles
@@ -377,12 +380,65 @@ do {
             Show-AvailableDrivers 
         }
         "4" {
-            $printerToDelete = Read-Host "Nom de l'imprimante à supprimer"
-            try {
-                Remove-Printer -Name $printerToDelete -Confirm:$true
-                Write-ColorOutput "Imprimante supprimée." "Green"
-            } catch {
-                Write-ColorOutput "Erreur: $($_.Exception.Message)" "Red"
+            $printers = Show-ExistingPrinters
+            if ($printers) {
+                do {
+                    $deleteChoice = Read-Host "Entrez le NUMÉRO de l'imprimante à supprimer (ou 0 pour annuler)"
+                    if ($deleteChoice -eq "0") {
+                        Write-ColorOutput "Suppression annulée." "Yellow"
+                        break
+                    }
+                    if ($deleteChoice -match '^\d+
+        "5" { 
+            Write-ColorOutput "Au revoir!" "Green"
+            break 
+        }
+        default { 
+            Write-ColorOutput "Choix invalide. Veuillez sélectionner 1-5." "Red" 
+        }
+    }
+    
+    if ($choice -ne "5") {
+        Read-Host "`nAppuyez sur Entrée pour continuer..."
+        Clear-Host
+    }
+} while ($choice -ne "5")
+
+# Exemples d'utilisation :
+# Ce script fonctionne maintenant en mode entièrement interactif
+# Lancez simplement : .\GestionImprimanteLocale.ps1 -and ([int]$deleteChoice -ge 1 -and [int]$deleteChoice -le $printers.Count)) {
+                        $selectedIndex = [int]$deleteChoice - 1
+                        $printerToDelete = $printers[$selectedIndex]
+                        try {
+                            Remove-Printer -Name $printerToDelete.Name -Confirm:$true
+                            Write-ColorOutput "Imprimante '$($printerToDelete.Name)' supprimée avec succès." "Green"
+                        } catch {
+                            Write-ColorOutput "Erreur lors de la suppression de l'imprimante: $($_.Exception.Message)" "Red"
+                        }
+                    } else {
+                        Write-ColorOutput "Choix invalide. Veuillez entrer un numéro valide ou 0 pour annuler." "Red"
+                    }
+                } while (-not ($deleteChoice -match '^\d+
+        "5" { 
+            Write-ColorOutput "Au revoir!" "Green"
+            break 
+        }
+        default { 
+            Write-ColorOutput "Choix invalide. Veuillez sélectionner 1-5." "Red" 
+        }
+    }
+    
+    if ($choice -ne "5") {
+        Read-Host "`nAppuyez sur Entrée pour continuer..."
+        Clear-Host
+    }
+} while ($choice -ne "5")
+
+# Exemples d'utilisation :
+# Ce script fonctionne maintenant en mode entièrement interactif
+# Lancez simplement : .\GestionImprimanteLocale.ps1 -and ([int]$deleteChoice -ge 0 -and [int]$deleteChoice -le $printers.Count)))
+            } else {
+                Write-ColorOutput "Aucune imprimante à supprimer." "Yellow"
             }
         }
         "5" { 
