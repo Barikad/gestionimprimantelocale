@@ -388,25 +388,7 @@ do {
                         Write-ColorOutput "Suppression annulée." "Yellow"
                         break
                     }
-                    if ($deleteChoice -match '^\d+
-        "5" { 
-            Write-ColorOutput "Au revoir!" "Green"
-            break 
-        }
-        default { 
-            Write-ColorOutput "Choix invalide. Veuillez sélectionner 1-5." "Red" 
-        }
-    }
-    
-    if ($choice -ne "5") {
-        Read-Host "`nAppuyez sur Entrée pour continuer..."
-        Clear-Host
-    }
-} while ($choice -ne "5")
-
-# Exemples d'utilisation :
-# Ce script fonctionne maintenant en mode entièrement interactif
-# Lancez simplement : .\GestionImprimanteLocale.ps1 -and ([int]$deleteChoice -ge 1 -and [int]$deleteChoice -le $printers.Count)) {
+                    if ($deleteChoice -match '^\d+ -and ([int]$deleteChoice -ge 1 -and [int]$deleteChoice -le $printers.Count)) {
                         $selectedIndex = [int]$deleteChoice - 1
                         $printerToDelete = $printers[$selectedIndex]
                         try {
@@ -418,25 +400,7 @@ do {
                     } else {
                         Write-ColorOutput "Choix invalide. Veuillez entrer un numéro valide ou 0 pour annuler." "Red"
                     }
-                } while (-not ($deleteChoice -match '^\d+
-        "5" { 
-            Write-ColorOutput "Au revoir!" "Green"
-            break 
-        }
-        default { 
-            Write-ColorOutput "Choix invalide. Veuillez sélectionner 1-5." "Red" 
-        }
-    }
-    
-    if ($choice -ne "5") {
-        Read-Host "`nAppuyez sur Entrée pour continuer..."
-        Clear-Host
-    }
-} while ($choice -ne "5")
-
-# Exemples d'utilisation :
-# Ce script fonctionne maintenant en mode entièrement interactif
-# Lancez simplement : .\GestionImprimanteLocale.ps1 -and ([int]$deleteChoice -ge 0 -and [int]$deleteChoice -le $printers.Count)))
+                } while (-not ($deleteChoice -match '^\d+ -and ([int]$deleteChoice -ge 0 -and [int]$deleteChoice -le $printers.Count)))
             } else {
                 Write-ColorOutput "Aucune imprimante à supprimer." "Yellow"
             }
