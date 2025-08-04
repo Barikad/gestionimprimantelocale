@@ -1,6 +1,6 @@
 # GestionImprimanteLocale.ps1
 
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.0%2B-blue.svg)](https://docs.microsoft.com/powershell/)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue.svg?style=for-the-badge&logo=powershell&logoColor=white)](https://docs.microsoft.com/powershell/)
 [![Windows](https://img.shields.io/badge/Platform-Windows-lightgrey.svg)](https://www.microsoft.com/windows)
 
 ## 📋 Description
@@ -55,7 +55,7 @@
    ```powershell
    Get-ExecutionPolicy
    # Si nécessaire :
-   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+   Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope CurrentUser
    ```
 
 ## 🚀 Utilisation
@@ -275,26 +275,12 @@ Test d'impression : Oui
 
 ## 🤝 Contribution
 
-1. **Fork** le projet
-2. **Créer** une branche pour votre fonctionnalité (`git checkout -b feature/nouvelle-fonctionnalite`)
-3. **Commit** vos changements (`git commit -am 'Ajout nouvelle fonctionnalité'`)
-4. **Push** vers la branche (`git push origin feature/nouvelle-fonctionnalite`)
-5. **Créer** une Merge Request
+Les contributions sont les bienvenues. Veuillez consulter les directives de contribution du dépôt principal.
 
-## 👥 Auteurs
+## ⚖️ Licence
 
-- **Joachim COQBLIN* - *Développement initial* - [Gitlab](https://gitlab.villejuif.fr/J-COQBLIN)
-
-## 🙏 Remerciements
-
-- [Claude](https://claude.ai/public/artifacts/de380ff7-6089-423f-a43a-878be05d90ac) 
+Ce projet est distribué sous une licence open source (à définir, par exemple MIT ou Apache 2.0) pour sa publication publique.
 
 ## 📞 Support
 
-Pour toute question ou problème :
-- **Issues GitLab** : [Créer un ticket](https://gitlab.villejuif.fr/dsio_infra/scripts-utiles/-/issues)
-- **Documentation** : [Wiki du projet](https://gitlab.com/votre-projet/gestion-imprimante-locale/-/wikis/home)
-
----
-
-**Note** : Ce script a été testé sur Windows 10/11 et Windows Server 2019/2022. Pour d'autres versions, des ajustements peuvent être nécessaires.
+Pour toute question ou problème, veuillez ouvrir un ticket sur le dépôt GitLab public.
