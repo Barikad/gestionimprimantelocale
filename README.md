@@ -46,10 +46,10 @@
 
    1. *Cloner le repository :*
    ```bash
-   git clone git@git.villejuif.fr:dsio_infra/scripts-utiles.git
+   git clone https://gitlab.villejuif.fr/depots-public/gestionimprimantelocale.git
    ```
    2. *télécharger le script :*
-      Il est télélchargeable [depuis ce lien](https://gitlab.villejuif.fr/dsio_infra/scripts-utiles/-/raw/main/GestionImprimanteLocale/GestionImprimanteLocale.ps1?ref_type=heads&inline=false)
+      Il est télélchargeable [depuis ce lien](https://gitlab.villejuif.fr/depots-public/gestionimprimantelocale/-/raw/main/GestionImprimanteLocale.ps1?ref_type=heads&inline=false)
 
 2. **Vérifier la politique d'exécution PowerShell :**
    ```powershell
