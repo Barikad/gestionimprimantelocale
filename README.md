@@ -1,6 +1,6 @@
 # GestionImprimanteLocale.ps1
 
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](https://www.gnu.org/licenses/gpl-3.0)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPLv3-blue.svg?style=for-the-badge)](https://www.gnu.org/licenses/agpl-3.0)
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue.svg?style=for-the-badge&logo=powershell&logoColor=white)](https://docs.microsoft.com/powershell/)
 [![Windows](https://img.shields.io/badge/Platform-Windows-lightgrey.svg?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 
@@ -280,7 +280,7 @@ Les contributions sont les bienvenues. Veuillez consulter les directives de cont
 
 ## ⚖️ Licence
 
-Ce projet est distribué sous une licence open source (à définir, par exemple MIT ou Apache 2.0) pour sa publication publique.
+Ce script est distribué sous la licence [GNU Affero General Public License Version 3 (AGPLv3)](./LICENCE.md).
 
 ## 📞 Support
 
