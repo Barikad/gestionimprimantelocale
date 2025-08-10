@@ -6,34 +6,32 @@
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue.svg?style=for-the-badge&logo=powershell&logoColor=white)](https://docs.microsoft.com/powershell/)
 [![Windows](https://img.shields.io/badge/Platform-Windows-lightgrey.svg?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 
-## 📋 Description
-
-Script PowerShell interactif pour simplifier la création, la configuration et la gestion d'imprimantes locales sous Windows.
-
-## ✨ Fonctionnalités
-
--   Création, suppression et affichage des imprimantes.
--   Support des ports TCP/IP et USB.
--   Configuration avancée (drivers, partage, etc.).
--   Interface de menu interactive.
-
-## 🔧 Prérequis
-
--   Windows 10/11 ou Windows Server 2016+.
--   PowerShell 5.0 ou supérieur.
--   Privilèges administrateur.
+Script PowerShell interactif pour simplifier la gestion d'imprimantes locales sous Windows.
 
 ## 🚀 Utilisation
 
-Exécutez le script dans une console PowerShell avec des privilèges administrateur :
+Exécutez le script avec des privilèges administrateur :
 ```powershell
 .\GestionImprimanteLocale.ps1
 ```
-Suivez ensuite les instructions du menu.
+Le menu principal vous guidera :
+```
+=== MENU PRINCIPAL ===
+1. Créer une nouvelle imprimante
+2. Afficher les imprimantes existantes
+3. Afficher les drivers disponibles
+4. Supprimer une imprimante
+5. Quitter
+```
 
-## ⚙️ Configuration
+## Exemple de Création
 
-Les valeurs par défaut (nom de l'imprimante, IP, etc.) peuvent être modifiées directement au début du script.
+Le script vous demandera interactivement toutes les informations nécessaires :
+- **Nom de l'imprimante**
+- **Type de connexion** (TCP/IP ou USB)
+- **Adresse IP** ou port USB
+- **Nom du driver** (avec une liste de sélection)
+- **Options** (partage, imprimante par défaut, etc.)
 
 ## ⚖️ Licence
 
@@ -50,34 +48,32 @@ Ce script est distribué sous la licence [GNU Affero General Public License Vers
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue.svg?style=for-the-badge&logo=powershell&logoColor=white)](https://docs.microsoft.com/powershell/)
 [![Windows](https://img.shields.io/badge/Platform-Windows-lightgrey.svg?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 
-## 📋 Description
-
-An interactive PowerShell script to simplify the creation, configuration, and management of local printers in Windows.
-
-## ✨ Features
-
--   Create, delete, and list printers.
--   Support for TCP/IP and USB ports.
--   Advanced configuration (drivers, sharing, etc.).
--   Interactive menu interface.
-
-## 🔧 Prerequisites
-
--   Windows 10/11 or Windows Server 2016+.
--   PowerShell 5.0 or higher.
--   Administrator privileges.
+An interactive PowerShell script to simplify the management of local printers in Windows.
 
 ## 🚀 Usage
 
-Run the script in a PowerShell console with administrator privileges:
+Run the script with administrator privileges:
 ```powershell
 .\GestionImprimanteLocale.ps1
 ```
-Then follow the menu instructions.
+The main menu will guide you:
+```
+=== MAIN MENU ===
+1. Create a new printer
+2. List existing printers
+3. List available drivers
+4. Delete a printer
+5. Exit
+```
 
-## ⚙️ Configuration
+## Creation Example
 
-Default values (printer name, IP address, etc.) can be modified directly at the beginning of the script.
+The script will interactively ask for all necessary information:
+- **Printer Name**
+- **Connection Type** (TCP/IP or USB)
+- **IP Address** or USB port
+- **Driver Name** (with a selection list)
+- **Options** (sharing, default printer, etc.)
 
 ## ⚖️ License
 
