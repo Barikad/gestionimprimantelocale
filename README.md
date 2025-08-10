@@ -14,24 +14,14 @@ Exécutez le script avec des privilèges administrateur :
 ```powershell
 .\GestionImprimanteLocale.ps1
 ```
-Le menu principal vous guidera :
-```
-=== MENU PRINCIPAL ===
-1. Créer une nouvelle imprimante
-2. Afficher les imprimantes existantes
-3. Afficher les drivers disponibles
-4. Supprimer une imprimante
-5. Quitter
-```
+Le menu principal vous guidera.
 
-## Exemple de Création
+## ✨ Fonctionnalités
 
-Le script vous demandera interactivement toutes les informations nécessaires :
-- **Nom de l'imprimante**
-- **Type de connexion** (TCP/IP ou USB)
-- **Adresse IP** ou port USB
-- **Nom du driver** (avec une liste de sélection)
-- **Options** (partage, imprimante par défaut, etc.)
+-   Création, suppression et affichage des imprimantes.
+-   Support des ports TCP/IP et USB.
+-   Configuration avancée (drivers, partage, etc.).
+-   Interface de menu interactive.
 
 ## ⚖️ Licence
 
@@ -56,24 +46,14 @@ Run the script with administrator privileges:
 ```powershell
 .\GestionImprimanteLocale.ps1
 ```
-The main menu will guide you:
-```
-=== MAIN MENU ===
-1. Create a new printer
-2. List existing printers
-3. List available drivers
-4. Delete a printer
-5. Exit
-```
+The main menu will guide you.
 
-## Creation Example
+## ✨ Features
 
-The script will interactively ask for all necessary information:
-- **Printer Name**
-- **Connection Type** (TCP/IP or USB)
-- **IP Address** or USB port
-- **Driver Name** (with a selection list)
-- **Options** (sharing, default printer, etc.)
+-   Create, delete, and list printers.
+-   Support for TCP/IP and USB ports.
+-   Advanced configuration (drivers, sharing, etc.).
+-   Interactive menu interface.
 
 ## ⚖️ License
 
