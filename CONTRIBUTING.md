@@ -4,22 +4,39 @@
 
 ## 🇫🇷 Français
 
-### Contexte
+### Contexte du Projet
 
-Ce projet est un sous-ensemble d'un dépôt privé plus large (`dsio_infra/scripts-utiles`) et est publié via une synchronisation "subtree". Pour cette raison, le processus de contribution est spécifique.
+Merci de votre intérêt pour ce projet !
 
-**Veuillez ne pas ouvrir de Merge Request directement sur ce dépôt public.**
+Ce dépôt est un miroir public synchronisé automatiquement depuis un dépôt de développement interne. Pour cette raison, nous ne pouvons malheureusement pas accepter de Merge Requests directement ici.
+
+Cependant, vos retours, rapports de bugs et propositions de code sont extrêmement précieux pour nous.
 
 ### Comment Contribuer ?
 
-Toutes les contributions (corrections de bugs, nouvelles fonctionnalités, améliorations de la documentation) doivent être proposées sur le dépôt principal.
+#### Pour les Bugs et Suggestions
 
-1.  **Inscription** : Vous devez d'abord posséder un compte sur notre instance GitLab : [`https://gitlab.villejuif.fr`](https://gitlab.villejuif.fr). L'inscription est ouverte.
-2.  **Créer un Ticket (Issue)** : Pour tout bug ou suggestion, veuillez ouvrir un ticket sur le dépôt principal pour en discuter :
-    -   [Ouvrir un ticket sur `scripts-utiles`](https://gitlab.villejuif.fr/dsio_infra/scripts-utiles/-/issues)
-3.  **Proposer une Modification** : Si vous souhaitez proposer du code, veuillez suivre le guide de contribution du dépôt principal pour créer une Merge Request. Votre modification sera ensuite synchronisée automatiquement vers ce projet public.
+La meilleure façon de nous faire part d'un bug ou d'une idée est d'ouvrir un ticket sur ce dépôt GitLab.
 
-Merci de votre compréhension et de votre aide !
+1.  **Inscription** : Si ce n'est pas déjà fait, vous pouvez vous inscrire sur notre instance GitLab : [`https://gitlab.villejuif.fr`](https://gitlab.villejuif.fr).
+2.  **Ouvrir un Ticket** : Utilisez l'onglet "Issues" de ce projet pour nous soumettre des rapports de bugs détaillés ou des suggestions de nouvelles fonctionnalités.
+
+#### Pour Proposer des Modifications de Code (via les Issues)
+
+Conformément à la licence AGPLv3, vous êtes libre de cloner ou forker ce projet où vous le souhaitez (sur GitLab.com, GitHub, etc.). Si vous souhaitez que nous intégrions vos modifications, voici la procédure à suivre :
+
+1.  **Clonez ou forkez** ce dépôt sur la plateforme de votre choix.
+2.  **Créez une branche** et effectuez vos modifications de code.
+3.  **Ouvrez un ticket (Issue)** sur **notre** dépôt public.
+4.  Dans la description du ticket, **expliquez vos changements** et, surtout, **fournissez un lien** vers votre dépôt et votre branche pour que nous puissions examiner votre code.
+
+### Que se passe-t-il ensuite ?
+
+1.  Notre équipe examinera votre ticket (et votre code, si fourni).
+2.  Si la modification est acceptée, elle sera implémentée dans notre dépôt interne.
+3.  Lors de la prochaine synchronisation, la mise à jour apparaîtra automatiquement dans ce dépôt public.
+
+Merci pour votre contribution !
 
 ---
 ---
@@ -28,19 +45,36 @@ Merci de votre compréhension et de votre aide !
 
 ## 🇬🇧 English Version
 
-### Context
+### Project Context
 
-This project is a subset of a larger, private repository (`dsio_infra/scripts-utiles`) and is published as a Git subtree. For this reason, the contribution process is specific.
+Thank you for your interest in this project!
 
-**Please do not open Merge Requests directly on this public repository.**
+This repository is a public mirror that is automatically synchronized from an internal development repository. For this reason, we unfortunately cannot accept Merge Requests directly here.
+
+However, your feedback, bug reports, and code proposals are extremely valuable to us.
 
 ### How to Contribute
 
-All contributions (bug fixes, new features, documentation improvements) must be submitted to the main repository.
+#### For Bugs and Suggestions
 
-1.  **Registration**: You must first have an account on our GitLab instance: [`https://gitlab.villejuif.fr`](https://gitlab.villejuif.fr). Registration is open.
-2.  **Create an Issue**: For any bug or suggestion, please open an issue on the main repository to discuss it:
-    -   [Open an issue on `scripts-utiles`](https://gitlab.villejuif.fr/dsio_infra/scripts-utiles/-/issues)
-3.  **Propose a Change**: If you wish to propose code, please follow the contribution guide of the main repository to create a Merge Request. Your changes will then be automatically synchronized to this public project.
+The best way to report a bug or suggest an idea is to open an issue on this GitLab repository.
 
-Thank you for your understanding and your help!
+1.  **Sign Up**: If you haven't already, you can register on our GitLab instance: [`https://gitlab.villejuif.fr`](https://gitlab.villejuif.fr).
+2.  **Open an Issue**: Please use the "Issues" tab of this project to submit detailed bug reports or new feature suggestions.
+
+#### To Propose Code Changes (via Issues)
+
+In accordance with the AGPLv3 license, you are free to clone or fork this project wherever you like (on GitLab.com, GitHub, etc.). If you would like us to integrate your changes, please follow this procedure:
+
+1.  **Clone or fork** this repository on the platform of your choice.
+2.  **Create a branch** and make your code changes.
+3.  **Open an Issue** on **our** public repository.
+4.  In the issue description, **explain your changes** and, most importantly, **provide a link** to your repository and branch so we can review your code.
+
+### What happens next?
+
+1.  Our team will review your issue (and your code, if provided).
+2.  If the change is accepted, it will be implemented in our internal repository.
+3.  During the next synchronization, the update will automatically appear in this public repository.
+
+Thank you for your contribution!
