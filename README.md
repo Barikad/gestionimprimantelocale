@@ -1,74 +1,79 @@
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPLv3-blue.svg?style=for-the-badge)](https://www.gnu.org/licenses/agpl-3.0)
+> [!NOTE]
+> Ceci est la version interne de l'outil. Une version publique, anonymisée et maintenue sous licence AGPLv3 est disponible sur [ce dépôt GitLab](https://gitlab.villejuif.fr/depots-public/public-gestionimprimantelocale).
+
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue.svg?style=for-the-badge&logo=powershell&logoColor=white)](https://docs.microsoft.com/powershell/)
 [![Windows](https://img.shields.io/badge/Platform-Windows-lightgrey.svg?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 
-[English Version below](#english-version)
+# GestionImprimanteLocale.ps1
 
-# Gestionnaire d'Imprimantes Locales
+## 📋 Description
+**GestionImprimanteLocale.ps1** est un script PowerShell interactif conçu pour simplifier la création, la configuration et la gestion d'imprimantes locales sous Windows. Il offre une interface utilisateur conviviale avec des valeurs par défaut personnalisables pour automatiser le déploiement d'imprimantes.
 
-## Objectif
-Ce script PowerShell fournit une interface en ligne de commande interactive pour simplifier la création, la gestion et la suppression d'imprimantes locales sur un poste de travail Windows.
+## ✨ Fonctionnalités
+-   **Création, suppression et affichage** des imprimantes.
+-   Support des ports **TCP/IP** et **USB**.
+-   Configuration avancée (drivers, partage, imprimante par défaut).
+-   Interface de menu interactive et colorée.
+-   **Test d'impression** après création.
 
-## Installation
-Aucune installation n'est requise. Il suffit de lancer le script principal dans une console PowerShell.
-```bash
-git clone https://gitlab.villejuif.fr/depots-public/public-gestionimprimantelocale.git
-cd public-gestionimprimantelocale
-```
+## 🔧 Prérequis
+-   Windows 10/11 ou Windows Server 2016+.
+-   PowerShell 5.0 ou supérieur.
+-   **Privilèges administrateur** pour exécuter le script.
 
-## Fonctionnement
-Le script est entièrement piloté par un menu. Il guide l'utilisateur à travers les différentes étapes de configuration d'une imprimante, de la création du port (TCP/IP ou USB) à l'assignation d'un pilote, en passant par les options de partage et de test.
-
-### Options du Menu Principal
-1.  **Créer une nouvelle imprimante :** Lance un assistant qui demande toutes les informations nécessaires.
-2.  **Afficher les imprimantes existantes :** Liste toutes les imprimantes actuellement installées.
-3.  **Afficher les drivers disponibles :** Liste tous les pilotes d'imprimante installés.
-4.  **Supprimer une imprimante :** Permet de sélectionner une imprimante à supprimer.
-5.  **Quitter :** Ferme le script.
-
-## Mode d'emploi
+## 🚀 Utilisation
 1.  Ouvrez une console PowerShell **en tant qu'administrateur**.
-2.  Exécutez la commande suivante :
+2.  Naviguez jusqu'au répertoire du script.
+3.  Exécutez la commande :
     ```powershell
     .\GestionImprimanteLocale.ps1
     ```
-3.  Suivez les instructions affichées dans le menu.
+4.  Suivez les instructions du menu.
 
-## Licence
-Ce projet est sous licence AGPLv3. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
-
----
-<a name="english-version"></a>
-
-# Local Printer Manager (English Version)
-
-## Objective
-This PowerShell script provides an interactive command-line interface to simplify the creation, management, and deletion of local printers on a Windows workstation.
-
-## Installation
-No installation is required. Simply run the main script in a PowerShell console.
-```bash
-git clone https://gitlab.villejuif.fr/depots-public/public-gestionimprimantelocale.git
-cd public-gestionimprimantelocale
+### Interface du menu principal
+```
+=== MENU PRINCIPAL ===
+1. Créer une nouvelle imprimante
+2. Afficher les imprimantes existantes
+3. Afficher les drivers disponibles
+4. Supprimer une imprimante
+5. Quitter
 ```
 
-## How It Works
-The script is entirely menu-driven. It guides the user through the various steps of configuring a printer, from creating the port (TCP/IP or USB) to assigning a driver, including sharing and testing options.
+## 📖 Guide d'utilisation détaillé
+Le script vous guidera à travers les étapes suivantes pour la création :
 
-### Main Menu Options
-1.  **Create a new printer:** Launches a wizard that asks for all necessary information.
-2.  **List existing printers:** Lists all currently installed printers.
-3.  **List available drivers:** Lists all installed printer drivers.
-4.  **Delete a printer:** Allows you to select a printer to delete.
-5.  **Exit:** Closes the script.
+#### **Étape 1 : Nom de l'imprimante**
+```
+Nom de l'imprimante [Mon_Imprimante_Locale]: HP_LaserJet_Bureau
+```
 
-## Usage
-1.  Open a PowerShell console **as an administrator**.
-2.  Run the following command:
-    ```powershell
-    .\GestionImprimanteLocale.ps1
-    ```
-3.  Follow the instructions displayed in the menu.
+#### **Étape 2 : Type de connexion (TCP/IP ou USB)**
+```
+Type de connexion :
+1. Port TCP/IP (Imprimante réseau)
+2. Port USB local
+Choisissez le type (1 ou 2): 1
+```
 
-## License
-This project is licensed under the AGPLv3 License. See the [LICENSE](LICENSE) file for details.
+#### **Étape 3 : Sélection du driver**
+```
+Drivers disponibles sur le système :
+  1. Generic / Text Only
+  2. HP LaserJet P1005
+  3. Canon LBP2900
+  ...
+Nom du driver [Generic / Text Only]: HP LaserJet P1005
+```
+
+#### **Étape 4 : Confirmation et options**
+```
+Confirmer la création de l'imprimante? (O/N): O
+Définir comme imprimante par défaut? (O/N): O
+Partager l'imprimante sur le réseau? (O/N): O
+Nom de partage [ImprimantePartagee]: HP_Partagee
+Effectuer un test d'impression? (O/N): O
+```
+
+## ⚙️ Configuration
+Les valeurs par défaut (nom de l'imprimante, IP, etc.) peuvent être modifiées directement au début du fichier de script pour s'adapter à votre environnement.
