@@ -1,60 +1,36 @@
-> [English version below](#english-version)
+> [!NOTE]
+> Ceci est la version interne de l'outil. Une version publique, anonymisée et maintenue sous licence AGPLv3 est disponible sur [ce dépôt GitLab](https://gitlab.villejuif.fr/depots-public/public-gestionimprimantelocale).
 
-# GestionImprimanteLocale.ps1
-
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPLv3-blue.svg?style=for-the-badge)](https://www.gnu.org/licenses/agpl-3.0)
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue.svg?style=for-the-badge&logo=powershell&logoColor=white)](https://docs.microsoft.com/powershell/)
 [![Windows](https://img.shields.io/badge/Platform-Windows-lightgrey.svg?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 
-Script PowerShell interactif pour simplifier la gestion d'imprimantes locales sous Windows.
+# Gestionnaire d'Imprimantes Locales
 
-## 🚀 Utilisation
+## Objectif
+Ce script PowerShell fournit une interface en ligne de commande interactive pour simplifier la création, la gestion et la suppression d'imprimantes locales sur un poste de travail Windows.
 
-Exécutez le script avec des privilèges administrateur :
-```powershell
-.\GestionImprimanteLocale.ps1
-```
-Le menu principal vous guidera.
+## Fonctionnement
+Le script est entièrement piloté par un menu. Il guide l'utilisateur à travers les différentes étapes de configuration d'une imprimante, de la création du port (TCP/IP ou USB) à l'assignation d'un pilote, en passant par les options de partage et de test.
 
-## ✨ Fonctionnalités
+### Options du Menu Principal
+1.  **Créer une nouvelle imprimante :** Lance un assistant qui demande toutes les informations nécessaires (nom, type de port, adresse IP/port USB, pilote, etc.).
+2.  **Afficher les imprimantes existantes :** Liste toutes les imprimantes actuellement installées sur le système.
+3.  **Afficher les drivers disponibles :** Liste tous les pilotes d'imprimante installés sur le système.
+4.  **Supprimer une imprimante :** Affiche la liste des imprimantes et permet d'en sélectionner une à supprimer.
+5.  **Quitter :** Ferme le script.
 
--   Création, suppression et affichage des imprimantes.
--   Support des ports TCP/IP et USB.
--   Configuration avancée (drivers, partage, etc.).
--   Interface de menu interactive.
+## Installation
+Aucune installation n'est requise. Il suffit de lancer le script principal dans une console PowerShell.
 
-## ⚖️ Licence
+## Mode d'emploi
+1.  Ouvrez une console PowerShell **en tant qu'administrateur**.
+2.  Naviguez jusqu'au répertoire du script.
+3.  Exécutez la commande suivante :
+    ```powershell
+    .\GestionImprimanteLocale.ps1
+    ```
+4.  Suivez les instructions affichées dans le menu.
 
-Ce script est distribué sous la licence [GNU Affero General Public License Version 3 (AGPLv3)](./LICENCE.md).
-
----
----
-
-# English Version
-
-# Manage-LocalPrinter.ps1
-
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPLv3-blue.svg?style=for-the-badge)](https://www.gnu.org/licenses/agpl-3.0)
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue.svg?style=for-the-badge&logo=powershell&logoColor=white)](https://docs.microsoft.com/powershell/)
-[![Windows](https://img.shields.io/badge/Platform-Windows-lightgrey.svg?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-
-An interactive PowerShell script to simplify the management of local printers in Windows.
-
-## 🚀 Usage
-
-Run the script with administrator privileges:
-```powershell
-.\GestionImprimanteLocale.ps1
-```
-The main menu will guide you.
-
-## ✨ Features
-
--   Create, delete, and list printers.
--   Support for TCP/IP and USB ports.
--   Advanced configuration (drivers, sharing, etc.).
--   Interactive menu interface.
-
-## ⚖️ License
-
-This script is distributed under the [GNU Affero General Public License Version 3 (AGPLv3)](./LICENSE.md).
+## Paramètres
+Ce script ne prend aucun paramètre en ligne de commande. Toutes les configurations se font de manière interactive via le menu.
+Les valeurs par défaut (nom de l'imprimante, IP, etc.) peuvent être modifiées directement au début du fichier de script.
