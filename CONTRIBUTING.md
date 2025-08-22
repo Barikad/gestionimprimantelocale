@@ -1,5 +1,19 @@
 # Guide de Contribution
 
+## Dépôt Officiel / Official Repository
+
+> **Français :**
+> Le développement et la maintenance de ce projet se font exclusivement sur notre instance GitLab : **[https://gitlab.villejuif.fr/depots-public/gestionimprimantelocale](https://gitlab.villejuif.fr/depots-public/gestionimprimantelocale)**.
+>
+> C'est le seul endroit où les contributions (rapports de bugs, suggestions, requêtes de fusion) seront acceptées.
+>
+> **English:**
+> Development and maintenance of this project occur exclusively on our GitLab instance: **[https://gitlab.villejuif.fr/depots-public/gestionimprimantelocale](https://gitlab.villejuif.fr/depots-public/gestionimprimantelocale)**.
+>
+> This is the only place where contributions (bug reports, suggestions, merge requests) will be accepted.
+
+---
+
 > [English version below](#english-version)
 
 ## 🇫🇷 Français
